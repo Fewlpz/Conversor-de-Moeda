@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <div class=" container">
+        <h1>Conversor de Moedas</h1>
+        <div class="form-group">
+            <label for="amount">Valor em Reais (R$):</label>
+            <input type="number" id="amount" placeholder="Digite o valor em reais" step="0.01">
+        </div>
+        <div class="form-group">
+            <label for="from">Converter para:</label>
+            <select id="from">
+                <option value="USD">Dólar (USD)</option>
+                <option value="BRL">Real (BRL)</option>
+                <option value="EUR">Euro (EUR)</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="to">Converter para:</label>
+            <select id="to">
+                <option value="USD">Dólar (USD)</option>
+                <option value="BRL">Real (BRL)</option>
+                <option value="EUR">Euro (EUR)</option>
+            </select>
+        <button id="convert-btn">Converter</button>
+        <div id="result" class="result-area">
+            <!-- O resultado aparecerá aqui -->
+        </div>
+    </div>
+    <script src="conversor.js"></script>
+</body>
+
+</html>
